@@ -1,6 +1,6 @@
 # Setting up a JupyterHub on AWS
 
-*See Tack 1 for my first, partially successful, attempt*
+*See Take 1 for my first, partially successful, attempt*
 
 I teach 1-3 day workshops with 10-40 people and getting all the software working is often a stumbling block and hinders students learning and progress. I am experimenting with using a JupyterHub on AWS to provide a virtual coding platform.
 
