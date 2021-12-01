@@ -9,4 +9,5 @@ Cost: The free tier, t2.micro, should be fine for set-up. I think you can leave 
 
 ## Things I haven't figure out yet
 
-How to get this working on something bigger than t2.micro. I suspect it is something on the AWS side. 
+* How to get this working on something bigger than t2.micro. I suspect it is something on the AWS side. 
+* Why won't `xarray-spatial` install?
