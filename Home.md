@@ -9,5 +9,5 @@ Cost: The free tier, t2.micro, should be fine for set-up. I think you can leave 
 
 ## Things I haven't figure out yet
 
-* How to get this working on something bigger than t2.micro. I suspect it is something on the AWS side. 
-* Why won't `xarray-spatial` install?
+* How to install TLJH directly on an instance bigger than t2.micro. I was able to install on t2.micro and then once installed, I could upgrade my instance to something bigger.
+* Why won't `xarray-spatial` install? I figured out that this needs more than 1G RAM (t2.micro) to install. I was able to install after I upgraded my t2.micro instance to t2.small.
